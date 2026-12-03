@@ -108,7 +108,7 @@ class WynncraftWorld(World):
             "starting_max_level",
             "level_increment",
             "gear_lock_mode",
-            "single_gear_rarity",
+            "gear_rarity_mode",
             "starting_gear_level",
             "gear_level_increment",
 

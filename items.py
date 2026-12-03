@@ -151,7 +151,7 @@ def create_all_items(world: WynncraftWorld) -> None:
 
     if len(gear_types) > 0:
         gear_item_count = ceil((world.max_level - world.options.starting_gear_level.value) / world.options.gear_level_increment.value)
-        if not world.options.single_gear_rarity.value:
+        if world.options.gear_rarity_mode.value == world.options.gear_rarity_mode.option_separate:
             for gear in gear_types:
                 itempool += [world.create_item("Progressive Unique " + gear) for _ in range(gear_item_count)]
                 itempool += [world.create_item("Progressive Rare " + gear) for _ in range(gear_item_count)]
@@ -161,6 +161,10 @@ def create_all_items(world: WynncraftWorld) -> None:
             for gear in gear_types:
                 itempool += [world.create_item("Progressive " + gear) for _ in range(gear_item_count)]
                 gear_items += ["Progressive " + gear]
+
+        if world.options.gear_rarity_mode.value == world.options.gear_rarity_mode.option_progressive:
+            for gear in gear_types:
+                itempool += [world.create_item("Progressive " + gear + " Rarity") for _ in range(3)]
 
     number_of_items = len(itempool)
     number_of_unfilled_locations = len(world.multiworld.get_unfilled_locations(world.player))

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from operator import indexOf
 from typing import TYPE_CHECKING
 
 from math import ceil
@@ -167,16 +168,21 @@ def gear_levels_needed(level: int, world: WynncraftWorld):
     return ceil((level - world.options.starting_gear_level) / world.options.gear_level_increment.value)
 
 
+gear_rarities = ["Unique", "Rare", "Legendary+"]
 def gear_rule(world: WynncraftWorld, requirement: str) -> Rule:
     if world.options.gear_lock_mode.value == world.options.gear_lock_mode.option_off:
         return True_()
     parts = requirement.split(" ")
     if world.options.gear_lock_mode.value == world.options.gear_lock_mode.option_unified:
         parts[1] = "Gear"
-    if world.options.single_gear_rarity.value:
-        return Has("Progressive " + parts[1], count=int(gear_levels_needed(int(parts[2]), world)))
-    else:
+    if world.options.gear_rarity_mode.value == world.options.gear_rarity_mode.option_separate:
         return Has("Progressive " + parts[0] + " " + parts[1], count=int(gear_levels_needed(int(parts[2]), world)))
+    elif world.options.gear_rarity_mode.value == world.options.gear_rarity_mode.option_progressive:
+        return (Has("Progressive " + parts[1], count=int(gear_levels_needed(int(parts[2]), world))) &
+            Has("Progressive " + parts[1] + " Rarity", count=indexOf(gear_rarities, parts[0])+1))
+    else:
+        return Has("Progressive " + parts[1], count=int(gear_levels_needed(int(parts[2]), world)))
+
 
 def gear_access_rule(world: WynncraftWorld, level: int) -> Rule:
     if world.options.gear_lock_mode.value == world.options.gear_lock_mode.option_off:
@@ -190,7 +196,7 @@ def gear_access_rule(world: WynncraftWorld, level: int) -> Rule:
 
     rule = True_()
     levels_needed = int(gear_levels_needed(level, world))
-    if not world.options.single_gear_rarity.value:
+    if world.options.gear_rarity_mode.value == world.options.gear_rarity_mode.option_separate:
         for gear in gear_types:
             rule = rule & (
                     Has("Progressive Unique " + gear, count=levels_needed) |

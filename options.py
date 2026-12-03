@@ -257,14 +257,22 @@ class GearLockMode(Choice):
 
     default = option_unified
 
-class SingleGearRarity(Toggle):
+class GearRarityMode(Choice):
     """
-    Whether to combine all gear rarities (unique, rare, legendary+) into a single progressive level
+    How to handle different rarities of gear for gear lock.
+    Single: All gear rarities are unlocked with a single item
+    Separate: Each gear rarity (unique, rare, legendary) is unlocked separately
+    Progressive: Gear rarities are unlocked progressively up to the current max level
+    - (Normal -> Unique -> Rare -> Legendary+)
     """
 
-    display_name = "Single Gear Rarity"
+    display_name = "Gear Rarity Mode"
 
-    default = False
+    option_single = 0
+    option_separate = 1
+    option_progressive = 2
+
+    default = option_progressive
 
 class StartingGearLevel(Range):
     """
@@ -583,7 +591,7 @@ class WynncraftOptions(PerGameCommonOptions):
     level_increment: LevelIncrement
     extra_max_levels: ExtraMaxLevels
     gear_lock_mode: GearLockMode
-    single_gear_rarity: SingleGearRarity
+    gear_rarity_mode: GearRarityMode
     starting_gear_level: StartingGearLevel
     gear_level_increment: GearLevelIncrement
     extra_gear_levels: ExtraGearLevels
@@ -632,7 +640,7 @@ option_groups = [
     ),
     OptionGroup(
         "Progression Options",
-        [StartingMaxLevel, LevelIncrement, ExtraMaxLevels, GearLockMode, SingleGearRarity, StartingGearLevel, GearLevelIncrement, ExtraGearLevels]
+        [StartingMaxLevel, LevelIncrement, ExtraMaxLevels, GearLockMode, GearRarityMode, StartingGearLevel, GearLevelIncrement, ExtraGearLevels]
     ),
     OptionGroup(
         "Check Options",
