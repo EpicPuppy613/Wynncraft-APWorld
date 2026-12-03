@@ -394,18 +394,6 @@ class RaidChecks(Toggle):
 
     default = False
 
-class WorldEventChecks(Toggle):
-    """
-    Earn items for completing unique world events.
-    Does not include 'Prelude to Annihilation'
-    Warning: World events cycle and may take a while to be completable
-    Check Count: Medium
-    """
-
-    display_name = "Eventsanity"
-
-    default = False
-
 class LootrunChecks(Toggle):
     """
     Earn items for completing unique lootruns.
@@ -610,7 +598,6 @@ class WynncraftOptions(PerGameCommonOptions):
     territory_checks: TerritoryChecks
     secret_checks: SecretChecks
     raid_checks: RaidChecks
-    world_event_checks: WorldEventChecks
     lootrun_checks: LootrunChecks
     time_trial_checks: TimeTrialChecks
 
@@ -649,7 +636,7 @@ option_groups = [
     ),
     OptionGroup(
         "Check Options",
-        [QuestChecks, MiniQuestChecks, CaveChecks, DungeonChecks, CorruptedDungeonChecks, LevelChecks, TerritoryChecks, SecretChecks, RaidChecks, WorldEventChecks, LootrunChecks, TimeTrialChecks]
+        [QuestChecks, MiniQuestChecks, CaveChecks, DungeonChecks, CorruptedDungeonChecks, LevelChecks, TerritoryChecks, SecretChecks, RaidChecks, LootrunChecks, TimeTrialChecks]
     ),
     OptionGroup(
         "QOL Options",

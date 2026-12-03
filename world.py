@@ -121,7 +121,6 @@ class WynncraftWorld(World):
             "territory_checks",
             "secret_checks",
             "raid_checks",
-            "world_event_checks",
             "lootrun_checks",
             "time_trial_checks",
 
@@ -170,8 +169,6 @@ class WynncraftWorld(World):
                 return self.options.secret_checks.value
             case "Raid":
                 return self.options.raid_checks.value
-            case "World Event":
-                return self.options.world_event_checks.value
             case "Lootrun":
                 return self.options.lootrun_checks.value
             case "Time Trial":
