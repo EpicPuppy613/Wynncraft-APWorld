@@ -164,7 +164,7 @@ Explore: Blaze Springs,TRUE,85,Cave,Location,00 12 00 7a,"Thesead Suburbs, Ranol
 Explore: Deserter's Camp,TRUE,85,Cave,Location,00 12 00 7b,"Canyon High Path, Path to the Dojo",,,,FALSE,,
 Explore: Guardians Cove,TRUE,85,Cave,Location,00 12 00 7c,Kitrios Barracks,,,,FALSE,,
 Explore: Broodmother's Bestiary,TRUE,85,Cave,Location,00 12 00 7d,"Displaced Housing, Cherry Blossom Grove",,,,FALSE,,
-Explore: Watery Waterfall,TRUE,85,Cave,Location,00 12 00 7e,"Canyon High Path, Path to the Dojo",,,,FALSE,,
+Explore: Tributary Waterfall,TRUE,85,Cave,Location,00 12 00 7e,"Canyon High Path, Path to the Dojo",,,,FALSE,,
 Explore: Abyssal Shine,TRUE,87,Cave,Location,00 12 00 7f,"Entrance to Thesead, Thesead Underpass",,,,FALSE,,
 Explore: Natural Sanctuary,TRUE,87,Cave,Location,00 12 00 80,"Troll Tower, Wayward Split, Parasitic Slime Mine, Turncoat Turnabout",,,,TRUE,,
 Explore: Colossi Infection,TRUE,88,Cave,Location,00 12 00 81,"Fleris Cranny, Troll Tower",,,,TRUE,,
@@ -204,6 +204,9 @@ Explore: Spiteful Crossing,TRUE,100,Cave,Location,00 12 00 a3,Sinister Forest,,,
 Explore: Aquaculture Aquifer,TRUE,100,Cave,Location,00 12 00 a9,Ava's Workshop,,,,TRUE,,
 Explore: Eyeball Gauntlet,TRUE,100,Cave,Location,00 12 00 ab,Forest of Eyes,,,,TRUE,,
 Explore: Statue Opening,TRUE,100,Cave,Location,00 12 00 ad,Forest of Eyes,,,,TRUE,,
+Explore: Uncovered Excavation,TRUE,100,Cave,Location,00 12 00 c7,Grey Ruins,,,,FALSE,,
+Explore: Irtitack Infestation,TRUE,100,Cave,Location,00 12 00 c8,Forgotten Town,,,,FALSE,,
+Explore: Interconnected Incomprehensibility,TRUE,100,Cave,Location,00 12 00 c9,Forgotten Town,,,,FALSE,,
 Explore: The Place Condensed,TRUE,101,Cave,Location,00 12 00 a2,Lutho,,Complete: A Journey Further,,TRUE,,
 Explore: Loot Symposium,TRUE,101,Cave,Location,00 12 00 a4,Toxic Drip,,,,TRUE,,
 Explore: Blind Burrow,TRUE,101,Cave,Location,00 12 00 a5,Final Step,,,,TRUE,,
@@ -407,6 +410,7 @@ Complete: Slay Hedoro,TRUE,111,Mini-Quest,Location,00 14 00 1e,Industrial Sector
 Complete: Hunt Banshee Stags,TRUE,112,Mini-Quest,Location,00 14 00 1f,Aldwell,,Complete: Revelations in Fall,,FALSE,,
 Complete: Collect White Lilies,TRUE,116,Mini-Quest,Location,00 14 00 23,"Hyloch, Fort Tericen",,Complete: Revelations in Fall,,FALSE,,
 Complete: Hunt Woolly Rhinos,TRUE,117,Mini-Quest,Location,00 14 00 20,Citadel's Shadow,,Complete: Revelations in Fall,,FALSE,,
+Complete: A Sticky Situtation,TRUE,118,Mini-Quest,Location,00 14 00 24,"University Campus, Forts in Fall, Royal Barracks",,Complete: Ensemble of Hope,,FALSE,,
 Complete: King's Recruit,TRUE,1,Quest,Location,00 11 00 01,Ragni,,,,FALSE,,
 Complete: Enzan's Brother,TRUE,1,Quest,Location,00 11 00 02,Emerald Trail,,,,TRUE,,
 Complete: Dearly Departed,TRUE,2,Quest,Location,00 11 00 03,Ragni,,,,FALSE,,
@@ -709,7 +713,7 @@ Meteor Crater,TRUE,49,Region,Item,00 01 00 54,"Sunspark Orc Camp, Sablestone Orc
 Iron Road,TRUE,49,Region,Item,00 01 00 55,"Meteor Crater, Goblin Plains West, Forgotten Path, Lizardman Camp",,,,FALSE,,49
 Harnort Compound,TRUE,49,Region,Item,00 01 00 eb,"Karoc Quarry, Bucie Waterfall",,,,FALSE,,49
 Sunspark Orc Camp,TRUE,49,Region,Item,00 01 00 ee,"Stonecave Orc Camp, Mudspring Orc Camp, Orc Lake, Meteor Crater, Swamp Mountain Arch",,,,FALSE,,49
-Entrance to Olux,TRUE,50,Region,Item,00 01 00 51,"Bloody Trail, Lizardman Lake, Lizardman Camp, Shady Shack, Olux",,,,FALSE,,#N/A
+Entrance to Olux,TRUE,50,Region,Item,00 01 00 51,"Bloody Trail, Lizardman Lake, Lizardman Camp, Shady Shack, Olux",,,,FALSE,,55
 Forgotten Path,TRUE,50,Region,Item,00 01 00 58,"Bloody Trail, Iron Road, Goblin Plains East",,,,FALSE,,#N/A
 Herb Cave,TRUE,50,Region,Item,00 01 00 94,"Jungle Entrance, Troms Lake",,,,FALSE,,#N/A
 Orc Battlegrounds,TRUE,50,Region,Item,00 01 00 99,"Centerworld Fortress, Mangled Lake",,,,FALSE,,50
@@ -996,14 +1000,14 @@ Fort Hegea,TRUE,112,Region,Item,00 01 01 82,"Alder Understory, Aldwell",,,,FALSE
 Aldwell,TRUE,112,Region,Default,,"Deforested Ecotone, Fort Hegea, Alder Understory, Verdant Grove",,,,FALSE,,112
 Highlands Gate,TRUE,113,Region,Item,00 01 01 7f,"Verdant Grove, Alder Understory",,,,FALSE,,113
 Verdant Grove,TRUE,113,Region,Item,00 01 01 81,"Contested District, Aldwell, Deforested Ecotone, Highlands Gate",,,,FALSE,,113
-Alder Understory,TRUE,114,Region,Item,00 01 01 80,"Fort Tericen, Aldwell, Highlands Gate, Fort Hegea",,,,FALSE,,115
+Alder Understory,TRUE,114,Region,Item,00 01 01 80,"Fort Tericen, Aldwell, Highlands Gate, Fort Hegea",,,,FALSE,,114
 Fort Tericen,TRUE,115,Region,Item,00 01 01 86,"Alder Understory, Citadel's Shadow, Hyloch, Lake Rieke, Feuding Houses",,,,FALSE,,116
 Contested District,TRUE,115,Region,Default,,Verdant Grove,,,,FALSE,,115
 Hyloch,TRUE,115,Region,Default,,"Fort Tericen, Lake Rieke",,,,FALSE,,115
-Lake Rieke,TRUE,116,Region,Item,00 01 01 87,"Hyloch, Frosty Outpost, Fort Tericen",,,,FALSE,,118
+Citadel's Shadow,TRUE,116,Region,Item,00 01 01 84,"Gates to Aelumia, Fort Tericen",,,,FALSE,,116
+Lake Rieke,TRUE,116,Region,Item,00 01 01 87,"Hyloch, Frosty Outpost, Fort Tericen",,,,FALSE,,116
+Frosty Outpost,TRUE,116,Region,Item,00 01 01 88,"Lake Rieke, Feuding Houses",,,,FALSE,,116
 Feuding Houses,TRUE,116,Region,Item,00 01 01 89,"Frosty Outpost, Fort Tericen",,,,FALSE,,116
-Citadel's Shadow,TRUE,117,Region,Item,00 01 01 84,"Gates to Aelumia, Fort Tericen",,,,FALSE,,117
-Frosty Outpost,TRUE,117,Region,Item,00 01 01 88,"Lake Rieke, Feuding Houses",,,,FALSE,,117
 Gates to Aelumia,TRUE,118,Region,Item,00 01 01 8b,Citadel's Shadow,,,,FALSE,,118
 Discover: Far From the Roots,TRUE,1,Secret,Location,00 1b 00 02,Emerald Trail,,Complete: Enzan's Brother,,TRUE,,
 Discover: Ragni's Secret Library,TRUE,1,Secret,Location,00 1b 00 04,Ragni,,,,TRUE,,
@@ -1580,23 +1584,28 @@ Visit: Alder Understory,TRUE,114,Territory,Location,00 17 01 80,Alder Understory
 Visit: Fort Tericen,TRUE,115,Territory,Location,00 17 01 86,Fort Tericen,,,,FALSE,,
 Visit: Hyloch,TRUE,115,Territory,Location,00 17 01 b3,Hyloch,,,,FALSE,,
 Visit: Contested District,TRUE,115,Territory,Location,00 17 01 b4,Contested District,,,,FALSE,,
+Visit: Citadel's Shadow,TRUE,116,Territory,Location,00 17 01 84,Citadel's Shadow,,,,FALSE,,
 Visit: Lake Rieke,TRUE,116,Territory,Location,00 17 01 87,Lake Rieke,,,,FALSE,,
+Visit: Frosty Outpost,TRUE,116,Territory,Location,00 17 01 88,Frosty Outpost,,,,FALSE,,
 Visit: Feuding Houses,TRUE,116,Territory,Location,00 17 01 89,Feuding Houses,,,,FALSE,,
-Visit: Citadel's Shadow,TRUE,117,Territory,Location,00 17 01 84,Citadel's Shadow,,,,FALSE,,
-Visit: Frosty Outpost,TRUE,117,Territory,Location,00 17 01 88,Frosty Outpost,,,,FALSE,,
 Visit: Gates to Aelumia,TRUE,118,Territory,Location,00 17 01 8b,Gates to Aelumia,,,,FALSE,,
 Race: Black Road Runaround,TRUE,17,Time Trial,Location,00 1c 00 01,"Ternaves Tunnel, Ternaves, Black Road, Abandoned Mines Entrance, Mine Base Plains, Essren's Hut",,Complete: Stable Story,,FALSE,,
 Race: Fast-Paced Pilgrimage,TRUE,23,Time Trial,Location,00 1c 00 02,"Nemract Cathedral, Scorched Trail, Ancient Nemract",,"Complete: Brothers Return, Complete: Stable Story",,FALSE,,
 Race: Rush Around the Ruins,TRUE,27,Time Trial,Location,00 1c 00 03,"Tempo Town, Time Valley, Little Wood",,Complete: Stable Story,,FALSE,,
 Race: Dash Across the Dunes,TRUE,31,Time Trial,Location,00 1c 00 04,"Invaded Barracks, Barren Sands, Cascading Oasis, Gloopy Cave, Ruined Villa, Ancient Excavation, Owl Tribe, Eagle Tribe, Accursed Dunes",,Complete: Stable Story,,FALSE,,
 Race: Llevigar Leg Day,TRUE,40,Time Trial,Location,00 1c 00 05,"Llevigar Stables, Entrance to Gavel, Llevigar, Llevigar Gate, Sanguine Spider Den, Cliffhearth Orc Camp",,Complete: Stable Story,,FALSE,,
+Race: Swampland Scramble,TRUE,55,Time Trial,Location,00 1c 00 0f,"Olux Lumberyard, Lizardman Lake, Entrance to Olux, Bloody Trail, Shady Shack, Infested Sinkhole, Witching Road, Maiden Tower",,,,FALSE,,
 Race: Hazardous Hike,TRUE,80,Time Trial,Location,00 1c 00 06,"Outer Aldorei Town, Timeworn Arch, Panda Path, Panda Kingdom",,"Complete: Aldorei's Secret Part II, Complete: Stable Story",,FALSE,,
 Race: South Canyon Competition,TRUE,86,Time Trial,Location,00 1c 00 07,"Bantisu Air Temple, Elephelk Trail, Ragni Main Entrance, Elefolk Stomping Grounds, Featherfall Cliffs, Protector's Pathway, Kandon-Beda",,Complete: The Canyon Guides,,FALSE,,
 Race: Bremmyn Bustle,TRUE,88,Time Trial,Location,00 1c 00 08,Lion Lair,,Complete: The Canyon Guides,,FALSE,,
+Race: Volcanic Venture,TRUE,92,Time Trial,Location,00 1c 00 11,"Dogun Ritual Site, Lava Lakes, Pyroclastic Flow, Freezing Heights, Dragonbone Graveyard",,,,FALSE,,
 Race: Sky-High Soar,TRUE,95,Time Trial,Location,00 1c 00 09,"Ahmsord, Sky Falls, Sky Island Ascent, Temple Island, Ahmsord Outskirts, Swamp Island, Astraulus' Tower, Dragonling Nests",,Complete: The Canyon Guides,,FALSE,,
-Race: Abyssal Aerobatics,TRUE,97,Time Trial,Location,00 1c 00 10,Ahmsord,,Complete: One Thousand Meters Under,,FALSE,,
-Race: Stygian Sprint,TRUE,103,Time Trial,Location,00 1c 00 11,"Bizarre Passage, Broken Road, Worm Tunnel, Grey Ruins, Forgotten Town, Forest of Eyes, Sinister Forest, Lutho, Paths of Sludge, Toxic Drip, Toxic Caves, Void Valley, Final Step",,"Complete: A Journey Further, Complete: Stable Story",,FALSE,,
-Race: Autumnal Athletics,TRUE,107,Time Trial,Location,00 1c 00 12,"Forts in Fall, Fort Torann, Xima Valley, Royal Dam, The Frog Bog",,"Complete: A Journey Home, Complete: Stable Story",,FALSE,,
+Race: Abyssal Aerobatics,TRUE,97,Time Trial,Location,00 1c 00 0a,Ahmsord,,Complete: One Thousand Meters Under,,FALSE,,
+Race: Stygian Sprint,TRUE,103,Time Trial,Location,00 1c 00 0b,"Bizarre Passage, Broken Road, Worm Tunnel, Grey Ruins, Forgotten Town, Forest of Eyes, Sinister Forest, Lutho, Paths of Sludge, Toxic Drip, Toxic Caves, Void Valley, Final Step",,"Complete: A Journey Further, Complete: Stable Story",,FALSE,,
+Race: Autumnal Athletics,TRUE,107,Time Trial,Location,00 1c 00 0c,"Forts in Fall, Fort Torann, Xima Valley, Royal Dam, The Frog Bog",,"Complete: A Journey Home, Complete: Stable Story",,FALSE,,
+Race: Mistwood March,TRUE,114,Time Trial,Location,00 1c 00 0d,"Fort Hegea, Alder Understory, Highlands Gate, Aldwell, Verdant Grove, Deforested Ecotone",,,,FALSE,,
+Race: Lexdale Lumber,TRUE,115,Time Trial,Location,00 1c 00 10,"Lexdale, Old Crossroads, Path to Talor, Entrance to Kander, Path to the Penitentiary, Viscera Pits, Lexdale Penitentiary",,,,FALSE,,
+Race: Hyloch Hustle,TRUE,116,Time Trial,Location,00 1c 00 0e,"Hyloch, Lake Rieke, Frosty Outpost, Feuding Houses, Fort Tericen, Citadel's Shadow, Royal Dam, Lake Gitephe",,,,FALSE,,
 Clear: Haywire Defender,TRUE,5,World Event,Location,00 1a 00 01,Ancient Waterworks,,,,FALSE,,
 Clear: Approaching Raid,TRUE,5,World Event,Location,00 1a 00 02,Ragni Countryside South,,,,FALSE,,
 Clear: Skittering Spiders,TRUE,6,World Event,Location,00 1a 00 03,Arachnid Woods,,Complete: Infested Plants,,FALSE,,
@@ -1776,4 +1785,4 @@ Zone: Aubern Forest,TRUE,104,Zone,Item,00 01 10 69,"The Frog Bog, Festival Groun
 Zone: Roughworks,TRUE,108,Zone,Item,00 01 10 6a,"Agricultural Sector, Residence Sector, Water Processing Sector, Industrial Sector, University Campus, Deforested Ecotone",,,,FALSE,,
 Zone: Mistwoods,TRUE,112,Zone,Item,00 01 10 6b,"Verdant Grove, Highlands Gate, Alder Understory, Fort Hegea",,,,FALSE,,
 Zone: Highlands,TRUE,115,Zone,Item,00 01 10 6c,"Fort Tericen, Feuding Houses, Lake Rieke, Frosty Outpost",,,,FALSE,,
-Zone: Gates to Aelumia,TRUE,117,Zone,Item,00 01 10 6d,"Gates to Aelumia, Citadel's Shadow",,,,FALSE,,
+Zone: Gates to Aelumia,TRUE,116,Zone,Item,00 01 10 6d,"Gates to Aelumia, Citadel's Shadow",,,,FALSE,,
