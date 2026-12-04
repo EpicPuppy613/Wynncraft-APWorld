@@ -260,16 +260,16 @@ class GearLockMode(Choice):
 class GearRarityMode(Choice):
     """
     How to handle different rarities of gear for gear lock.
-    Single: All gear rarities are unlocked with a single item
     Separate: Each gear rarity (unique, rare, legendary) is unlocked separately
+    Single: All gear rarities are unlocked with a single item
     Progressive: Gear rarities are unlocked progressively up to the current max level
     - (Normal -> Unique -> Rare -> Legendary+)
     """
 
     display_name = "Gear Rarity Mode"
 
-    option_single = 0
-    option_separate = 1
+    option_separate = 0
+    option_single = 1
     option_progressive = 2
 
     default = option_progressive
