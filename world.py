@@ -174,7 +174,7 @@ class WynncraftWorld(World):
             case "Time Trial":
                 return self.options.time_trial_checks.value
             case _:
-                return True
+                return False
 
     def level_rule_enabled(self, rule_type: str):
         match rule_type:

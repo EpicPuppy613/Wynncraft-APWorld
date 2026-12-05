@@ -575,12 +575,12 @@ Complete: The Wartorn Palace,TRUE,119,Raid,Location,00 18 00 05,"Contested Distr
 Ragni Main Entrance,TRUE,1,Region,Item,00 01 00 00,"Emerald Trail, Ragni Countryside South, Ragni",,,,FALSE,,86
 Emerald Trail,TRUE,1,Region,Item,00 01 00 0c,"Ragni Main Entrance, Entrance to Nivla Woods, Farmers Settlement",,,,FALSE,,1
 Ragni,TRUE,1,Region,Default,,"Ragni Main Entrance, Ragni North Entrance, Ragni South Entrance",,,,TRUE,,1
-Ragni Countryside South,TRUE,2,Region,Item,00 01 00 04,"Ragni Main Entrance, Ragni Countryside North, Farmers Settlement",,,,FALSE,,5
+Ragni Countryside South,TRUE,2,Region,Item,00 01 00 04,"Ragni Main Entrance, Ragni Countryside North, Farmers Settlement",,,,FALSE,,6
 Ragni Countryside North,TRUE,2,Region,Item,00 01 00 05,"Riverbank Knoll, Ragni Countryside South, Coastal Trail, Maltic",,,,FALSE,,2
 Coastal Trail,TRUE,2,Region,Item,00 01 00 1a,"Ragni Countryside North, Maltic Coast, Maltic",,,,FALSE,,2
 Ragni North Entrance,TRUE,3,Region,Item,00 01 00 01,"Katoa Ranch, Riverbank Knoll, Ragni",,,,FALSE,,3
 Katoa Ranch,TRUE,3,Region,Item,00 01 00 02,"Ragni North Entrance, Riverbank Knoll",,,,FALSE,,3
-Riverbank Knoll,TRUE,3,Region,Item,00 01 00 03,"Ragni North Entrance, Katoa Ranch, Ragni Countryside North",,,,FALSE,,8
+Riverbank Knoll,TRUE,3,Region,Item,00 01 00 03,"Ragni North Entrance, Katoa Ranch, Ragni Countryside North",,,,FALSE,,#N/A
 Farmers Settlement,TRUE,4,Region,Item,00 01 00 06,"Emerald Trail, Maltic, Nomads' Refuge, Ragni Countryside South, Ancient Waterworks",,,,FALSE,,5
 Nivla Woods,TRUE,4,Region,Item,00 01 00 0d,"Entrance to Nivla Woods, Road to Time Valley, Alekin, Blooming Boulders",,,,FALSE,,4
 Entrance to Nivla Woods,TRUE,4,Region,Item,00 01 00 0e,"Emerald Trail, Nomads' Refuge, Road to Time Valley, Nivla Woods",,,,FALSE,,4
@@ -621,7 +621,7 @@ Nemract Cathedral,TRUE,18,Region,Item,00 01 00 26,"Nemract, Mount Wynn Inn, Anci
 Mount Wynn Inn,TRUE,18,Region,Item,00 01 00 28,"Nemract, Nested Cliffside, Razed Inn, Ancient Nemract, Blackstring Den, Nemract Cathedral",,,,FALSE,,20
 Nested Cliffside,TRUE,18,Region,Item,00 01 00 2a,"Nivla Woods Exit, Mount Wynn Inn, Blackstring Den, Webbed Fracture",,,,FALSE,,#N/A
 Razed Inn,TRUE,18,Region,Item,00 01 00 2b,"Mount Wynn Inn, Corrupted Tower",,,,FALSE,,#N/A
-Ancient Nemract,TRUE,18,Region,Item,00 01 00 33,"Mount Wynn Inn, Scorched Trail, Corrupted Tower, Nemract Cathedral, Cathedral Harbour",,,,FALSE,,20
+Ancient Nemract,TRUE,18,Region,Item,00 01 00 33,"Mount Wynn Inn, Scorched Trail, Corrupted Tower, Nemract Cathedral, Cathedral Harbour",,,,FALSE,,21
 Nemract,TRUE,18,Region,Default,,"Mount Wynn Inn, Nemract Cathedral, Rocky Shore, Selchar",,,,FALSE,,18
 Ragni South Entrance,TRUE,20,Region,Item,00 01 00 1b,"Pigmen Ravines, Sulphuric Hollow, Ragni",,,,FALSE,,25
 Sulphuric Hollow,TRUE,20,Region,Item,00 01 00 1c,"Ragni South Entrance, Little Wood",,,,FALSE,,20
@@ -631,7 +631,7 @@ Durum Barley Islet,TRUE,20,Region,Item,00 01 00 2f,Durum Isles Barn,,,,FALSE,,#N
 Durum Isles Barn,TRUE,20,Region,Item,00 01 00 31,"Durum Barley Islet, Durum Oat Islet, Durum Malt Islet, Selchar",,,,FALSE,,#N/A
 Mining Base Camp,TRUE,20,Region,Item,00 01 00 37,"Abandoned Mines Entrance, Abandoned Mines, Abandoned Pass, Mine Base Plains",,,,FALSE,,20
 Abandoned Mines,TRUE,20,Region,Item,00 01 00 3b,"Mining Base Camp, Mine Base Plains",,,,FALSE,,20
-Plains Lake,TRUE,20,Region,Item,00 01 00 3d,"Roots of Corruption, Desolate Valley, Mine Base Plains, Corrupted Warfront, Detlas",,,,FALSE,,20
+Plains Lake,TRUE,20,Region,Item,00 01 00 3d,"Roots of Corruption, Desolate Valley, Mine Base Plains, Corrupted Warfront, Detlas",,,,FALSE,,24
 Roots of Corruption,TRUE,20,Region,Item,00 01 00 40,"Corrupted Road, Corrupted River, Corrupted Warfront, Plains Lake",,,,FALSE,,20
 Selchar,TRUE,20,Region,Default,,"Nemract, Rooster Island, Bear Zoo, Zhight Island, Corkus Castle, Pirate Town, Lost Atoll, Volcanic Excavation, Entrance to Gavel, Tree Island, Maro Peaks, Skien's Island, Dreary Docks, Nodguj Nation, Durum Isles Barn, Mage Island, Half Moon Island, Florist's Hut, Jofash Docks, Royal Gate",,,,FALSE,,28
 Sanctuary Bridge,TRUE,22,Region,Item,00 01 00 3f,"Time Valley, Frosty Spikes",,,,FALSE,,22
@@ -656,7 +656,7 @@ Invaded Barracks,TRUE,30,Region,Item,00 01 00 c0,Barren Sands,,,,FALSE,,30
 Barren Sands,TRUE,30,Region,Item,00 01 00 c1,"Invaded Barracks, Accursed Dunes, Gloopy Cave",,,,FALSE,,30
 Cascading Oasis,TRUE,30,Region,Item,00 01 00 c3,"Gloopy Cave, Mummy's Tomb, Dusty Pit",,,,FALSE,,30
 Gloopy Cave,TRUE,30,Region,Item,00 01 00 c4,"Barren Sands, Cascading Oasis, Ruined Villa, Almuj",,,,FALSE,,30
-Dusty Pit,TRUE,30,Region,Item,00 01 00 c7,"Cascading Oasis, Almuj",,,,FALSE,,30
+Dusty Pit,TRUE,30,Region,Item,00 01 00 c7,"Cascading Oasis, Almuj",,,,FALSE,,#N/A
 Almuj Slums,TRUE,30,Region,Item,00 01 00 c8,"Ruined Villa, Ancient Excavation, Almuj, Owl Tribe",,,,FALSE,,30
 Almuj,TRUE,30,Region,Default,,"Gloopy Cave, Ruined Villa, Almuj Slums, Entrance to Almuj, Dusty Pit",,,,FALSE,,30
 Eagle Tribe,TRUE,31,Region,Item,00 01 00 bd,"Sunrise Plateau, Owl Tribe, Accursed Dunes",,,,FALSE,,31
@@ -680,8 +680,8 @@ Frosty Spikes,TRUE,40,Region,Item,00 01 00 44,"Elkurn, Florist's Hut, Frozen Hom
 Santa's Hideout,TRUE,40,Region,Item,00 01 00 90,"Icy Island, Nodguj Nation",,,,FALSE,,#N/A
 Icy Island,TRUE,40,Region,Item,00 01 00 96,"Dujgon Nation, Nodguj Nation, Santa's Hideout",,,,FALSE,,#N/A
 Wolves' Den,TRUE,40,Region,Item,00 01 00 b2,"Bob's Tomb, Frigid Crossroads, Nesaak",,,,FALSE,,40
-Florist's Hut,TRUE,40,Region,Item,00 01 00 b4,"Bob's Tomb, Frosty Spikes, Frozen Homestead, Nesaak, Nesaak Transition, Selchar",,,,FALSE,,43
-Frozen Homestead,TRUE,40,Region,Item,00 01 00 b5,"Frigid Crossroads, Frosty Spikes, Abandoned Lumberyard, Nesaak, Florist's Hut",,,,FALSE,,43
+Florist's Hut,TRUE,40,Region,Item,00 01 00 b4,"Bob's Tomb, Frosty Spikes, Frozen Homestead, Nesaak, Nesaak Transition, Selchar",,,,FALSE,,45
+Frozen Homestead,TRUE,40,Region,Item,00 01 00 b5,"Frigid Crossroads, Frosty Spikes, Abandoned Lumberyard, Nesaak, Florist's Hut",,,,FALSE,,45
 Abandoned Lumberyard,TRUE,40,Region,Item,00 01 00 b7,"Frozen Homestead, Frosty Spikes",,,,FALSE,,40
 Nesaak,TRUE,40,Region,Default,,"Wolves' Den, Frigid Crossroads, Florist's Hut, Frozen Homestead, Bob's Tomb",,,,FALSE,,43
 Nodguj Nation,TRUE,40,Region,Default,,"Dujgon Nation, Santa's Hideout, Icy Island, Selchar",,,,FALSE,,40
@@ -717,7 +717,7 @@ Entrance to Olux,TRUE,50,Region,Item,00 01 00 51,"Bloody Trail, Lizardman Lake, 
 Forgotten Path,TRUE,50,Region,Item,00 01 00 58,"Bloody Trail, Iron Road, Goblin Plains East",,,,FALSE,,#N/A
 Herb Cave,TRUE,50,Region,Item,00 01 00 94,"Jungle Entrance, Troms Lake",,,,FALSE,,#N/A
 Orc Battlegrounds,TRUE,50,Region,Item,00 01 00 99,"Centerworld Fortress, Mangled Lake",,,,FALSE,,50
-Great Bridge,TRUE,50,Region,Item,00 01 00 b8,"Icy Vigil, Jungle Entrance",,,,FALSE,,60
+Great Bridge,TRUE,50,Region,Item,00 01 00 b8,"Icy Vigil, Jungle Entrance",,,,FALSE,,#N/A
 Jungle Entrance,TRUE,50,Region,Item,00 01 00 b9,"Great Bridge, Monte's Village, Herb Cave",,,,FALSE,,50
 Apprentice Huts,TRUE,50,Region,Item,00 01 00 ba,"Monte's Village, Iboju Village, Troms Lake",,,,FALSE,,52
 Troms Lake,TRUE,50,Region,Item,00 01 00 bb,"Apprentice Huts, Temple of Legends, Troms, Herb Cave",,,,FALSE,,52
@@ -728,16 +728,16 @@ Maiden Tower,TRUE,50,Region,Item,00 01 00 dd,"Floral Peaks, Witching Road, Forgo
 Bloody Trail,TRUE,50,Region,Item,00 01 00 e0,"Lizardman Lake, Lizardman Camp, Entrance to Olux, Forgotten Path, Overtaken Outpost, Mangled Lake",,,,FALSE,,50
 Lizardman Camp,TRUE,50,Region,Item,00 01 00 e3,"Bloody Trail, Entrance to Olux, Swamp Mountain Arch, Iron Road",,,,FALSE,,50
 Swamp Mountain Arch,TRUE,50,Region,Item,00 01 00 e4,"Floral Peaks, Lizardman Camp, Shady Shack, Sunspark Orc Camp",,,,FALSE,,53
-Shady Shack,TRUE,50,Region,Item,00 01 00 e5,"Maiden Tower, Forgotten Burrows, Entrance to Olux, Swamp Mountain Arch",,,,FALSE,,53
+Shady Shack,TRUE,50,Region,Item,00 01 00 e5,"Maiden Tower, Forgotten Burrows, Entrance to Olux, Swamp Mountain Arch",,,,FALSE,,55
 Centerworld Fortress,TRUE,50,Region,Item,00 01 00 f1,"Entrance to Bucie, Road to Light Forest, Orc Battlegrounds",,,,FALSE,,64
 Mangled Lake,TRUE,50,Region,Item,00 01 01 09,"Bloody Trail, Overtaken Outpost, Caritat Mansion, Orc Battlegrounds",,,,FALSE,,61
-Monte's Village,TRUE,50,Region,Item,00 01 01 6c,"Jungle Entrance, Apprentice Huts",,,,FALSE,,50
+Monte's Village,TRUE,50,Region,Item,00 01 01 6c,"Jungle Entrance, Apprentice Huts",,,,FALSE,,52
 Olux,TRUE,50,Region,Default,,"Lizardman Lake, Olux Lumberyard, Entrance to Olux, Path to the Grootslangs",,,,FALSE,,50
 Troms,TRUE,50,Region,Default,,"Troms Lake, Temple of Legends",,,,FALSE,,52
 Iboju Village,TRUE,50,Region,Default,,"Apprentice Huts, Fountain of Youth",,,,FALSE,,52
 Temple of Legends,TRUE,52,Region,Item,00 01 00 4c,"Troms Lake, Troms",,,,FALSE,,52
 Infested Sinkhole,TRUE,53,Region,Item,00 01 00 de,"Witching Road, Forgotten Burrows, Secluded Workshop, Naga Lake",,,,FALSE,,53
-Forgotten Burrows,TRUE,53,Region,Item,00 01 00 df,"Maiden Tower, Infested Sinkhole, Shady Shack, Naga Lake, Path to the Grootslangs",,,,FALSE,,53
+Forgotten Burrows,TRUE,53,Region,Item,00 01 00 df,"Maiden Tower, Infested Sinkhole, Shady Shack, Naga Lake, Path to the Grootslangs",,,,FALSE,,54
 Lizardman Lake,TRUE,53,Region,Item,00 01 00 e1,"Bloody Trail, Olux Lumberyard, Entrance to Olux, Olux, Fading Forest",,,,FALSE,,53
 Olux Lumberyard,TRUE,53,Region,Item,00 01 00 e2,"Lizardman Lake, Olux, Fading Forest",,,,FALSE,,53
 Twisted Ridge,TRUE,54,Region,Item,00 01 00 95,"Gelibord Watermill, Gelibord",,,,FALSE,,60
@@ -768,7 +768,7 @@ Guardian of the Forest,TRUE,69,Region,Item,00 01 00 f6,"Efilim Crossroads, Wood 
 Wood Sprite Hideaway,TRUE,69,Region,Item,00 01 00 f7,"Guardian of the Forest, Path to Light's Secret, Dodegar's Forge, Road to Light Forest",,,,FALSE,,75
 Mantis Nest,TRUE,70,Region,Item,00 01 00 5a,"Aldorei Valley Outskirts, Myconid Descent, Mycelial Expanse, Chasm Overlook, Aldorei Springs",,,,FALSE,,71
 Path to Cinfras,TRUE,70,Region,Item,00 01 00 5b,"The Forgery, Entrance to Cinfras, Mesquis Tower",,,,FALSE,,70
-Entrance to Kander,TRUE,70,Region,Item,00 01 00 5d,"Gelibord, Path to the Penitentiary, Faltach Manor, Path to Talor",,,,FALSE,,70
+Entrance to Kander,TRUE,70,Region,Item,00 01 00 5d,"Gelibord, Path to the Penitentiary, Faltach Manor, Path to Talor",,,,FALSE,,115
 Lifeless Forest,TRUE,70,Region,Item,00 01 00 c9,"Disturbed Crypt, Derelict Mansion",,,,FALSE,,70
 Disturbed Crypt,TRUE,70,Region,Item,00 01 00 ca,"Lifeless Forest, Dreary Docks",,,,FALSE,,70
 Derelict Mansion,TRUE,70,Region,Item,00 01 00 cb,"Lifeless Forest, Dreary Docks",,,,FALSE,,70
@@ -862,7 +862,7 @@ Path to the Dojo,TRUE,80,Region,Item,00 01 01 46,"Illuminant Path, The Hive, Dis
 Displaced Housing,TRUE,80,Region,Item,00 01 01 50,"Path to the Dojo, Cherry Blossom Grove, Entrance to Thesead, Thesead Suburbs",,,,FALSE,,80
 Cherry Blossom Grove,TRUE,80,Region,Item,00 01 01 51,"Path to the Dojo, Displaced Housing, Ranol's Farm",,,,FALSE,,80
 Corkus City Crossroads,TRUE,80,Region,Item,00 01 01 5a,"Fallen Factory, Road to Mine, Industrial Clearing, Corkus Forest, Corkus City",,,,FALSE,,93
-Road to Mine,TRUE,80,Region,Item,00 01 01 5b,"Corkus City Crossroads, Corkus City Mine, Corkus Sea Cove",,,,FALSE,,85
+Road to Mine,TRUE,80,Region,Item,00 01 01 5b,"Corkus City Crossroads, Corkus City Mine, Corkus Sea Cove",,,,FALSE,,89
 Troll's Challenge,TRUE,80,Region,Item,00 01 01 6e,"Colourful Mountaintop, Thanos Underpass, Thanos",,,,FALSE,,#N/A
 Thesead,TRUE,80,Region,Default,,"Entrance to Thesead, Thesead Suburbs",,,,FALSE,,80
 Eltom,TRUE,80,Region,Default,,"Ranol's Farm, Entrance to Molten Heights",,,,FALSE,,88
@@ -886,7 +886,7 @@ Wizard's Warning,TRUE,83,Region,Item,00 01 01 3b,"Canyon Walkway, Perilous Grott
 Harpy's Haunt North,TRUE,83,Region,Item,00 01 01 3c,"Harpy's Haunt South, Krolton's Cave",,,,FALSE,,83
 Bandit's Toll,TRUE,83,Region,Item,00 01 01 40,"Canyon Walkway, Wizard Tower, Illuminant Path",,,,FALSE,,83
 Wizard Tower,TRUE,83,Region,Item,00 01 01 41,"Bandit's Toll, Krolton's Cave",,,,FALSE,,83
-Wanderer's Way,TRUE,83,Region,Item,00 01 01 47,"Canyon High Path, Entrance to Thesead",,,,FALSE,,85
+Wanderer's Way,TRUE,83,Region,Item,00 01 01 47,"Canyon High Path, Entrance to Thesead",,,,FALSE,,#N/A
 Workshop Glade,TRUE,83,Region,Item,00 01 01 48,"Bantisu Approach, Thesead Underpass, Entrance to Thesead",,,,FALSE,,83
 Picnic Pond,TRUE,83,Region,Item,00 01 01 5e,"Corkus City, Corkus Forest, Avos Territory",,,,FALSE,,#N/A
 Avos Territory,TRUE,83,Region,Item,00 01 01 5f,"Picnic Pond, Overrun Docks, Retrofitted Manufactory",,,,FALSE,,83
@@ -989,7 +989,7 @@ Festival Grounds,TRUE,105,Region,Item,00 01 01 79,"The Frog Bog, Espren",,,,FALS
 The Lumbermill,TRUE,106,Region,Item,00 01 01 7a,"Forts in Fall, Espren, Royal Barracks",,,,FALSE,,107
 Royal Barracks,TRUE,106,Region,Item,00 01 01 8a,The Lumbermill,,,,FALSE,,108
 Lake Gitephe,TRUE,107,Region,Item,00 01 01 85,Royal Dam,,,,FALSE,,107
-Agricultural Sector,TRUE,108,Region,Item,00 01 01 7c,"Espren, Residence Sector, Water Processing Sector, Industrial Sector",,,,FALSE,,108
+Agricultural Sector,TRUE,108,Region,Item,00 01 01 7c,"Espren, Residence Sector, Water Processing Sector, Industrial Sector",,,,FALSE,,109
 Water Processing Sector,TRUE,108,Region,Item,00 01 01 7d,"Industrial Sector, Agricultural Sector",,,,FALSE,,108
 Industrial Sector,TRUE,108,Region,Item,00 01 01 7e,"Timasca, Agricultural Sector, Water Processing Sector",,,,FALSE,,108
 Deforested Ecotone,TRUE,108,Region,Item,00 01 01 83,"Timasca, Verdant Grove, Aldwell",,,,FALSE,,108
@@ -1610,75 +1610,6 @@ Race: Autumnal Athletics,TRUE,107,Time Trial,Location,00 1c 00 0c,"Forts in Fall
 Race: Mistwood March,TRUE,114,Time Trial,Location,00 1c 00 0d,"Fort Hegea, Alder Understory, Highlands Gate, Aldwell, Verdant Grove, Deforested Ecotone",,,,FALSE,,
 Race: Lexdale Lumber,TRUE,115,Time Trial,Location,00 1c 00 10,"Lexdale, Old Crossroads, Path to Talor, Entrance to Kander, Path to the Penitentiary, Viscera Pits, Lexdale Penitentiary",,,,FALSE,,
 Race: Hyloch Hustle,TRUE,116,Time Trial,Location,00 1c 00 0e,"Hyloch, Lake Rieke, Frosty Outpost, Feuding Houses, Fort Tericen, Citadel's Shadow, Royal Dam, Lake Gitephe",,,,FALSE,,
-Clear: Haywire Defender,TRUE,5,World Event,Location,00 1a 00 01,Ancient Waterworks,,,,FALSE,,
-Clear: Approaching Raid,TRUE,5,World Event,Location,00 1a 00 02,Ragni Countryside South,,,,FALSE,,
-Clear: Skittering Spiders,TRUE,6,World Event,Location,00 1a 00 03,Arachnid Woods,,Complete: Infested Plants,,FALSE,,
-Clear: Arachnid Ambush,TRUE,8,World Event,Location,00 1a 00 04,"Nomads' Refuge, Nivla Woods",,,,FALSE,,
-Clear: Overtaken Farm,TRUE,8,World Event,Location,00 1a 00 05,Riverbank Knoll,,,,FALSE,,
-Clear: Encroaching Blaze,TRUE,10,World Event,Location,00 1a 00 06,Road to Time Valley,,,,FALSE,,
-Clear: Encroaching Destruction,TRUE,15,World Event,Location,00 1a 00 07,Corrupted Warfront,,,,FALSE,,
-Clear: Dark Deacons,TRUE,15,World Event,Location,00 1a 00 09,Road to Time Valley,,,,FALSE,,
-Clear: Necromantic Site,TRUE,18,World Event,Location,00 1a 00 0a,Corrupted Tower,,,,FALSE,,
-Clear: Corrupted Spring,TRUE,20,World Event,Location,00 1a 00 08,Plains Lake,,,,FALSE,,
-Clear: Risen Return,TRUE,20,World Event,Location,00 1a 00 0b,"Mount Wynn Inn, Nemract",,,,FALSE,,
-Clear: Encroaching Misery,TRUE,20,World Event,Location,00 1a 00 0c,"Ancient Nemract, Mount Wynn Inn",,,,FALSE,,
-Clear: Tainted Shoreline,TRUE,24,World Event,Location,00 1a 00 0d,Cathedral Harbour,,,,FALSE,,
-Clear: Aeon Origin,TRUE,25,World Event,Location,00 1a 00 0e,Time Valley,,,,FALSE,,
-Clear Encroaching Reanimation,TRUE,30,World Event,Location,00 1a 00 0f,Dusty Pit,,,,FALSE,,
-Clear: Bowels of the Roots,TRUE,30,World Event,Location,00 1a 00 10,Roots of Corruption,,,,FALSE,,
-Clear: Improper Burial Rites,TRUE,35,World Event,Location,00 1a 00 11,Ruined Villa,,,,FALSE,,
-Clear: Blood-Encrusted Mastaba,TRUE,36,World Event,Location,00 1a 00 12,Gloopy Cave,,,,FALSE,,
-Clear: Failed Hunt,TRUE,40,World Event,Location,00 1a 00 13,Sunset Plateau,,Complete: Canyon Condor,,FALSE,,
-Clear: Encroaching Conflagration,TRUE,40,World Event,Location,00 1a 00 14,Sunrise Plateau,,,,FALSE,,
-Clear: Canine Ambush,TRUE,43,World Event,Location,00 1a 00 15,"Florist's Hut, Frozen Homestead, Frigid Crossroads",,,,FALSE,,
-Clear: Blazing Combustion,TRUE,43,World Event,Location,00 1a 00 16,Rymek,,,,FALSE,,
-Clear: Encroaching Ablation,TRUE,46,World Event,Location,00 1a 00 18,Florist's Hut,,,,FALSE,,
-Clear: Resting Grounds,TRUE,47,World Event,Location,00 1a 00 19,Twain Lake,,,,FALSE,,
-Clear: Slimy Schism,TRUE,50,World Event,Location,00 1a 00 1a,Monte's Village,,,,FALSE,,
-Clear: Swashbuckling Brawl,TRUE,50,World Event,Location,00 1a 00 1c,Nodguj Nation,,Complete: Ice Nations,,FALSE,,
-Clear: Rogue Wyrmling,TRUE,53,World Event,Location,00 1a 00 1b,"Forgotten Burrows, Shady Shack, Swamp Mountain Arch",,,,FALSE,,
-Clear: Lonely Islet,TRUE,55,World Event,Location,00 1a 00 17,Maro Peaks,,,,FALSE,,
-Clear: Desperate Ambush,TRUE,56,World Event,Location,00 1a 00 1d,Floral Peaks,,,,FALSE,,
-Clear: A Burning Memory,TRUE,60,World Event,Location,00 1a 00 1e,Great Bridge,,,,FALSE,,
-Clear: Encroaching Extinction,TRUE,65,World Event,Location,00 1a 00 1f,Entamis Village,,,,FALSE,,
-Clear: Peculiar Grotto,TRUE,70,World Event,Location,00 1a 00 20,"Collapsed Bridge, Mycelial Expanse",,,,FALSE,,
-Clear: Unsettling Encounters,TRUE,70,World Event,Location,00 1a 00 23,Entrance to Kander,,,,FALSE,,
-Clear: Light Emissaries,TRUE,71,World Event,Location,00 1a 00 22,Path to Light's Secret,,,,FALSE,,
-Clear: Visit from Beyond,TRUE,72,World Event,Location,00 1a 00 21,Path to Talor,,,,FALSE,,
-Clear: Abandoned Sentinels,TRUE,75,World Event,Location,00 1a 00 24,"Paper Trail, Big Mushroom Cave",,,,FALSE,,
-Clear: Despermech Occupation,TRUE,85,World Event,Location,00 1a 00 25,Road to Mine,,,,FALSE,,
-Clear: Ruff & Tumble,TRUE,85,World Event,Location,00 1a 00 26,Thesead Suburbs,,,,FALSE,,
-Clear: Colossi Ingrain,TRUE,85,World Event,Location,00 1a 00 27,Workshop Glade,,,,FALSE,,
-Clear: Territorial Trolls,TRUE,85,World Event,Location,00 1a 00 28,"Canyon Walkway, Wanderer's Way, Canyon High Path",,,,FALSE,,
-Clear: Realmic Antigen,TRUE,85,World Event,Location,00 1a 00 29,Nexus of Light,,,,FALSE,,
-Clear: Enraged Eagle,TRUE,85,World Event,Location,00 1a 00 2a,Featherfall Cliffs,,Complete: The Lost,,FALSE,,
-Clear: Bubbling Terrace,TRUE,90,World Event,Location,00 1a 00 2b,Entrance to Molten Heights,,,,FALSE,,
-Clear: Decommissioned War Machines,TRUE,90,World Event,Location,00 1a 00 2c,Balloon Airbase,,,,FALSE,,
-Clear: Infernal Caldera,TRUE,92,World Event,Location,00 1a 00 2d,Crater Descent,,,,FALSE,,
-Clear: Maar Ashpit,TRUE,94,World Event,Location,00 1a 00 2e,Freezing Heights,,,,FALSE,,
-Clear: Shattered Roosts,TRUE,95,World Event,Location,00 1a 00 2f,Ahmsord,,,,FALSE,,
-Clear: Ahms Monuments,TRUE,95,World Event,Location,00 1a 00 30,Jofash Docks,,,,FALSE,,
-Clear: Incomprehensible Cynosure,TRUE,100,World Event,Location,00 1a 00 31,"Broken Road, Forgotten Town",,Complete: A Journey Beyond,,FALSE,,
-Clear: Monument to Loss,TRUE,101,World Event,Location,00 1a 00 32,Gateway to Nothing,,Complete: A Journey Further,,FALSE,,
-Clear: Shapes in the Dark,TRUE,101,World Event,Location,00 1a 00 33,"Broken Road, Forgotten Town",,Complete: A Journey Beyond,,FALSE,,
-Clear: All Eyes on Me,TRUE,101,World Event,Location,00 1a 00 34,"Sinister Forest, Forest of Eyes",,Complete: A Journey Beyond,,FALSE,,
-Clear: Pestilential Downpour,TRUE,102,World Event,Location,00 1a 00 35,Toxic Caves,,Complete: A Journey Further,,FALSE,,
-Clear: Otherworldly Exhibition,TRUE,104,World Event,Location,00 1a 00 36,Final Step,,Complete: Eldritch Outlook,,FALSE,,
-Clear: Swampland Squabble,TRUE,105,World Event,Location,00 1a 00 37,The Frog Bog,,Complete: A Journey Home,,FALSE,,
-Clear: Autumn Poachers,TRUE,105,World Event,Location,00 1a 00 38,Forts in Fall,,Complete: A Journey Home,,FALSE,,
-Clear: Karoshi Union,TRUE,108,World Event,Location,00 1a 00 3a,Agricultural Sector,,Complete: Revelations in Fall,,FALSE,,
-Clear: Stackpeak Pinnacle,TRUE,108,World Event,Location,00 1a 00 3b,Xima Valley,,Complete: A Journey Home,,FALSE,,
-Clear: Biohazardous Bloom,TRUE,110,World Event,Location,00 1a 00 3c,Water Processing Sector,,Complete: Revelations in Fall,,FALSE,,
-Clear: Steel Skirmish,TRUE,110,World Event,Location,00 1a 00 3d,Industrial Sector,,Complete: Revelations in Fall,,FALSE,,
-Clear: Apiary Hive,TRUE,115,World Event,Location,00 1a 00 3e,Deforested Ecotone,,Complete: Revelations in Fall,,FALSE,,
-Clear: Fossil Fighters,TRUE,115,World Event,Location,00 1a 00 3f,Alder Understory,,Complete: Revelations in Fall,,FALSE,,
-Clear: Tree-Top Cradle,TRUE,115,World Event,Location,00 1a 00 40,Aldwell,,Complete: Revelations in Fall,,FALSE,,
-Clear: Citadel Barracks,TRUE,118,World Event,Location,00 1a 00 41,Royal Barracks,,Complete: Ensemble of Hope,,FALSE,,
-Clear: Glacial Training,TRUE,118,World Event,Location,00 1a 00 42,Frosty Outpost,,Complete: Revelations in Fall,,FALSE,,
-Clear: Patrolling Soldiers,TRUE,118,World Event,Location,00 1a 00 43,"Feuding Houses, Lake Rieke",,Complete: Revelations in Fall,,FALSE,,
-Clear: Mole Meet-Up,TRUE,119,World Event,Location,00 1a 00 44,Feuding Houses,,Complete: Revelations in Fall,,FALSE,,
-Clear: Royal Alchemists,TRUE,119,World Event,Location,00 1a 00 45,University Campus,,Complete: Ensemble of Hope,,FALSE,,
-Clear: Palace Guards,TRUE,120,World Event,Location,00 1a 00 46,"Contested District, University Campus",,Complete: Ensemble of Hope,,FALSE,,
 Zone: Emerald Trail,TRUE,1,Zone,Item,00 01 10 01,"Ragni Main Entrance, Emerald Trail, Entrance to Nivla Woods",,,,FALSE,,
 Zone: Ragni Countryside,TRUE,2,Zone,Item,00 01 10 02,"Ragni Countryside South, Ragni Countryside North, Coastal Trail",,,,FALSE,,
 Zone: Katoa Ranch,TRUE,3,Zone,Item,00 01 10 03,"Katoa Ranch, Ragni North Entrance, Riverbank Knoll",,,,FALSE,,

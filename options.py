@@ -272,7 +272,7 @@ class GearRarityMode(Choice):
     option_single = 1
     option_progressive = 2
 
-    default = option_progressive
+    default = option_single
 
 class StartingGearLevel(Range):
     """
