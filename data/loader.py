@@ -50,6 +50,7 @@ def build_row(in_row: dict[str, str]) -> dict[str, str]:
 # run some preprocessing for future use
 all_dungeons = {}
 all_quests = {}
+all_raids = {}
 region_zone = {}
 zone_regions = {}
 region_area = {}
@@ -61,6 +62,8 @@ for row in reader:
         all_dungeons[row[NAME].split(": ")[1]] = int(row[LEVEL])
     elif row[TYPE] == "Quest":
         all_quests[row[NAME].split(": ")[1]] = int(row[LEVEL])
+    elif row[TYPE] == "Raid":
+        all_raids[row[NAME].split(": ")[1]] = int(row[LEVEL])
 
     if row[IS_PREREQ] == "TRUE":
         prereqs[row[NAME]] = build_row(row)

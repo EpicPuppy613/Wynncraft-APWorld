@@ -6,8 +6,8 @@ from worlds.AutoWorld import World
 
 from . import items, locations, regions, rules, web_world
 from . import options as wynncraft_options  # rename due to a name conflict with World.options
-from .data.loader import all_dungeons, all_quests
-from .options import default_dungeon_map, default_quest_map
+from .data.loader import all_dungeons, all_quests, all_raids
+from .options import default_dungeon_map, default_quest_map, default_raid_map
 
 
 class WynncraftWorld(World):
@@ -32,10 +32,12 @@ class WynncraftWorld(World):
     max_level: int
     goal_dungeon: str
     goal_quest: str
+    goal_raid: str
 
     is_level_goal: bool
     is_dungeon_goal: bool
     is_quest_goal: bool
+    is_raid_goal: bool
 
     def generate_early(self) -> None:
         self.all_regions = []
@@ -72,12 +74,26 @@ class WynncraftWorld(World):
             self.goal_quest = "Complete: " + quest
             self.max_level = all_quests[quest] + self.options.extra_content_levels.value
 
+        elif self.options.goal_type.value == self.options.goal_type.option_raid:
+            if isinstance(self.options.goal_raid.value, int):
+                if not int(self.options.goal_raid.value) in default_raid_map:
+                    raise OptionError("Invalid raid choice")
+                raid = default_raid_map[int(self.options.goal_raid.value)]
+            else:
+                if not str(self.options.goal_raid.value) in all_raids:
+                    raise OptionError("Could not find raid: " + str(self.options.goal_raid.value))
+                raid = str(self.options.goal_raid.value)
+
+            self.goal_raid = "Complete: " + raid
+            self.max_level = all_raids[raid] + self.options.extra_content_levels.value
+
         else:
             raise OptionError("Invalid objective")
 
         self.is_level_goal = self.options.goal_type.value == self.options.goal_type.option_level
         self.is_dungeon_goal = self.options.goal_type.value == self.options.goal_type.option_dungeon
         self.is_quest_goal = self.options.goal_type.value == self.options.goal_type.option_quest
+        self.is_raid_goal = self.options.goal_type.value == self.options.goal_type.option_raid
 
     def create_regions(self) -> None:
         regions.create_and_connect_regions(self)
@@ -140,10 +156,16 @@ class WynncraftWorld(World):
             slot_data["goal_dungeon"] = self.goal_dungeon
         else:
             slot_data["goal_dungeon"] = ""
+
         if hasattr(self, "goal_quest"):
             slot_data["goal_quest"] = self.goal_quest
         else:
             slot_data["goal_quest"] = ""
+
+        if hasattr(self, "goal_raid"):
+            slot_data["goal_raid"] = self.goal_raid
+        else:
+            slot_data["goal_raid"] = ""
 
         slot_data["world_version"] = self.world_version.as_simple_string()
 

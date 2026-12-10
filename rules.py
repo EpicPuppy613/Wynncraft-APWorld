@@ -113,7 +113,8 @@ def set_all_location_rules(world: WynncraftWorld) -> None:
 
         if (not world.location_enabled(row[loader.TYPE]) and row[loader.IS_PREREQ] == "FALSE" and not
         ((world.is_dungeon_goal and row[loader.NAME] == world.goal_dungeon) or
-         (world.is_quest_goal and row[loader.NAME] == world.goal_quest))):
+         (world.is_quest_goal and row[loader.NAME] == world.goal_quest) or
+         (world.is_raid_goal and row[loader.NAME] == world.goal_raid))):
             continue
 
         regions = row[loader.REGION].copy()

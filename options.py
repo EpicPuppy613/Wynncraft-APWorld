@@ -9,6 +9,7 @@ class GoalType(Choice):
     Level: Reach the target level
     Dungeon: Complete the specified dungeon
     Quest: Complete the specified quest
+    Raid: Complete the specified raid
     """
 
     display_name = "Objective"
@@ -16,6 +17,7 @@ class GoalType(Choice):
     option_level = 0
     option_dungeon = 1
     option_quest = 2
+    option_raid = 3
 
     default = 0
 
@@ -124,6 +126,39 @@ class GoalQuest(TextChoice):
             return value
         if value in default_quest_map:
             return default_quest_map[value]
+        else:
+            return ""
+
+default_raid_map = {
+    0: "Nest of the Grootslangs",
+    1: "Orphion's Nexus of Light",
+    2: "The Canyon Colossus",
+    3: "The Nameless Anomaly",
+    4: "The Wartorn Palace"
+}
+
+class GoalRaid(TextChoice):
+    """
+    'Raid' objective only:
+    The raid to complete to win the game.
+    """
+
+    display_name = "Goal Raid"
+
+    option_notg = 0
+    option_onol = 1
+    option_tcc = 2
+    option_tna = 3
+    option_twp = 4
+
+    default = option_notg
+
+    @classmethod
+    def get_option_name(cls, value: str | int) -> str:
+        if isinstance(value, str):
+            return value
+        if value in default_raid_map:
+            return default_raid_map[value]
         else:
             return ""
 
@@ -578,6 +613,7 @@ class WynncraftOptions(PerGameCommonOptions):
     goal_level: GoalLevel
     goal_dungeon: GoalDungeon
     goal_quest: GoalQuest
+    goal_raid: GoalRaid
     extra_content_levels: ExtraContentLevels
 
     # Region Lock Options
@@ -632,7 +668,7 @@ class WynncraftOptions(PerGameCommonOptions):
 option_groups = [
     OptionGroup(
         "Goal Options",
-        [GoalType, GoalLevel, GoalDungeon, GoalQuest, ExtraContentLevels]
+        [GoalType, GoalLevel, GoalDungeon, GoalQuest, GoalRaid, ExtraContentLevels]
     ),
     OptionGroup(
         "Region Lock Options",

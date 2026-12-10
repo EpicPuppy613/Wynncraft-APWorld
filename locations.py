@@ -31,7 +31,8 @@ def create_all_locations(world: WynncraftWorld) -> None:
 
         if (not world.location_enabled(row[loader.TYPE]) and row[loader.IS_PREREQ] == "FALSE" and not
         ((world.is_dungeon_goal and row[loader.NAME] == world.goal_dungeon) or
-         (world.is_quest_goal and row[loader.NAME] == world.goal_quest))):
+         (world.is_quest_goal and row[loader.NAME] == world.goal_quest) or
+         (world.is_raid_goal and row[loader.NAME] == world.goal_raid))):
             continue
 
         if len(row[loader.REGION]) > 0 and row[loader.TYPE] != "Level":
@@ -40,7 +41,8 @@ def create_all_locations(world: WynncraftWorld) -> None:
             region = world.get_region("Menu")
 
         if ((world.is_dungeon_goal and row[loader.NAME] == world.goal_dungeon) or
-                (world.is_quest_goal and row[loader.NAME] == world.goal_quest)):
+                (world.is_quest_goal and row[loader.NAME] == world.goal_quest) or
+                (world.is_raid_goal and row[loader.NAME] == world.goal_raid)):
             region.add_event(row[loader.NAME], "Victory", location_type=WynncraftLocation, item_type=items.WynncraftItem)
         elif not world.location_enabled(row[loader.TYPE]) and row[loader.IS_PREREQ] == "TRUE":
             region.add_event(row[loader.NAME], "-", location_type=WynncraftLocation, item_type=items.WynncraftItem, show_in_spoiler=False)
